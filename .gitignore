@@ -1,0 +1,4 @@
+engine/agent
+stockfish/
+*.o
+.DS_Store
